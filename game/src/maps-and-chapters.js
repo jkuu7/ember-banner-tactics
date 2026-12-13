@@ -1,0 +1,110 @@
+// Ember Banner Tactics — the three-chapter campaign: maps, rosters, objectives.
+// Map rows are terrain characters from classes-and-terrain.js. Each chapter
+// asks a different question: rout the raiders, seize the shrine, kill the boss.
+
+export const CHAPTERS = [
+  {
+    id: 'ford',
+    title: 'Chapter 1 — The Silt Ford',
+    objectiveKind: 'rout',
+    objective: 'Rout the Ash Raiders',
+    intro: 'Raiders hold the far bank of the Silt River. Cross the plank bridge, '
+      + 'use the Emberwood for cover, and put the banner on their side of the water.',
+    palette: { sky: '#2b1d16', ground: '#8a6b4a', groundAlt: '#7d6042', accent: '#ffb347' },
+    map: [
+      '....ff...hh..',
+      '..f....~~..f.',
+      '.....f.~~....',
+      '.hh....~~.rr.',
+      '....f..bb....',
+      '..e....~~..f.',
+      '.....f.~~.hh.',
+      '.rr....~~....',
+      '....ff...f...',
+    ],
+    heroes: [
+      { cls: 'knight', name: 'Ser Brann', x: 2, y: 4 },
+      { cls: 'lancer', name: 'Wren', x: 1, y: 3 },
+      { cls: 'archer', name: 'Sella', x: 1, y: 5 },
+      { cls: 'mage', name: 'Odile', x: 2, y: 6 },
+      { cls: 'mender', name: 'Pell', x: 1, y: 4 },
+    ],
+    foes: [
+      { cls: 'raider', name: 'Ash Raider', x: 9, y: 4 },
+      { cls: 'raider', name: 'Ash Raider', x: 10, y: 3 },
+      { cls: 'hollow', name: 'Hollow Archer', x: 11, y: 2 },
+      { cls: 'raider', name: 'Ash Raider', x: 10, y: 6 },
+      { cls: 'hexer', name: 'Pale Hexer', x: 11, y: 5 },
+      { cls: 'brute', name: 'Cinder Brute', x: 11, y: 4 },
+    ],
+  },
+  {
+    id: 'shrine',
+    title: 'Chapter 2 — Shrine of the Last Ember',
+    objectiveKind: 'seize',
+    objective: 'Channel the Ember Shrine and hold it a full round',
+    intro: 'The shrine still burns, barely. Reach the ember, stand your ground on '
+      + 'the shrine stones, and Channel — then hold until that hero’s next turn while the hollow ones close in.',
+    palette: { sky: '#16202b', ground: '#5f7052', groundAlt: '#54654a', accent: '#ffd166' },
+    map: [
+      '.ff....ff....',
+      '....##....f..',
+      '..f....hh....',
+      '.....rr...f..',
+      '.h....rrsr.##',
+      '....rr....f..',
+      '..f....e.....',
+      '....ff....hh.',
+      '.e......ff...',
+    ],
+    heroes: [
+      { cls: 'knight', name: 'Ser Brann', x: 1, y: 4 },
+      { cls: 'lancer', name: 'Wren', x: 1, y: 3 },
+      { cls: 'archer', name: 'Sella', x: 0, y: 5 },
+      { cls: 'mage', name: 'Odile', x: 1, y: 6 },
+      { cls: 'mender', name: 'Pell', x: 0, y: 4 },
+    ],
+    foes: [
+      { cls: 'raider', name: 'Ash Raider', x: 9, y: 4 },
+      { cls: 'hollow', name: 'Hollow Archer', x: 11, y: 2 },
+      { cls: 'hexer', name: 'Pale Hexer', x: 10, y: 6 },
+      { cls: 'raider', name: 'Ash Raider', x: 8, y: 2 },
+      { cls: 'raider', name: 'Ash Raider', x: 8, y: 7 },
+      { cls: 'brute', name: 'Cinder Brute', x: 11, y: 5, hp: 34 },
+    ],
+  },
+  {
+    id: 'warden',
+    title: 'Chapter 3 — The Ashen Warden',
+    objectiveKind: 'boss',
+    objective: 'Defeat the Ashen Warden',
+    intro: 'The Warden hoards the valley’s last ember behind basalt walls. His guard '
+      + 'can be thinned or ignored — only the Warden himself has to fall.',
+    palette: { sky: '#241423', ground: '#6e5a63', groundAlt: '#62505a', accent: '#ff7b54' },
+    map: [
+      '..ff..##..ff.',
+      '.....#....h..',
+      '.hh..#..rr...',
+      '.....#.......',
+      '..e.....e..f.',
+      '.....#.......',
+      '.rr..#..hh...',
+      '.....#....f..',
+      '..f..##...e..',
+    ],
+    heroes: [
+      { cls: 'knight', name: 'Ser Brann', x: 2, y: 4 },
+      { cls: 'lancer', name: 'Wren', x: 1, y: 3 },
+      { cls: 'archer', name: 'Sella', x: 1, y: 5 },
+      { cls: 'mage', name: 'Odile', x: 2, y: 6 },
+      { cls: 'mender', name: 'Pell', x: 1, y: 4 },
+    ],
+    foes: [
+      { cls: 'warden', name: 'Ashen Warden', x: 11, y: 4, boss: true },
+      { cls: 'brute', name: 'Cinder Brute', x: 10, y: 3, hp: 32 },
+      { cls: 'hexer', name: 'Pale Hexer', x: 11, y: 6 },
+      { cls: 'raider', name: 'Ash Raider', x: 8, y: 4 },
+      { cls: 'raider', name: 'Ash Raider', x: 8, y: 6 },
+    ],
+  },
+];

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Banner Tactics — a turn-based tactics game</title>
+<meta name="description" content="An original turn-based tactics game: three campaign maps, five hero classes, terrain, flanking, abilities and exact damage previews.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="header"></header>
+  <div id="turn-order"></div>
+  <main id="stage">
+    <div id="board-wrap">
+      <canvas id="board" width="832" height="576"></canvas>
+      <div id="overlay"></div>
+    </div>
+    <aside id="side-panel"></aside>
+  </main>
+  <footer id="footer">
+    <div id="controls-help">
+      <span class="log-heading">CONTROLS</span>
+      <b>Mouse</b> move · attack · preview &nbsp; <b>Arrows/WASD</b> cursor &nbsp;
+      <b>Enter</b> select / strike &nbsp; <b>Q</b> ability &nbsp; <b>U</b> undo move &nbsp;
+      <b>Space</b> wait &nbsp; <b>Esc</b> back &nbsp; <b>H</b> help &nbsp; <b>M</b> mute &nbsp;·&nbsp;
+      <span class="swatch blue"></span> move
+      <span class="swatch red"></span> attack range
+      <span class="swatch orange"></span> ability area
+      <span class="ring hero-ring"></span> hero
+      <span class="ring foe-ring"></span> foe (hover = threat zone)
+    </div>
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
